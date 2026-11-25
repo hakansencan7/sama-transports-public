@@ -1,0 +1,5 @@
+body[data-service="transit-transportation"] .transit-operation-overview{padding:48px 6%;max-width:1440px;margin:0 auto}
+body[data-service="transit-transportation"] .transit-operation-overview h3{font-size:1rem;line-height:1.5}
+body[data-service="transit-transportation"] .transit-operation-overview p{line-height:1.75}
+body[data-service="transit-transportation"] .transit-operation-overview li{margin:24px 0}
+/* Gallery cards and the image viewer use the shared styles in service.css. */
